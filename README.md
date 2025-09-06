@@ -1,3 +1,5 @@
+# Learn how to Set Up the Functions Project below with all the details
+
 # Setting Up the Functions Project
 
 1. **Install Node.js and npm**
